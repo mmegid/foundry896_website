@@ -26,3 +26,10 @@ Mobile 390px and desktop 1440px image loading/overflow checks passed. Public PDF
 bytes match the revised artifact; Nginx configuration passed. Previous homepage
 and PDF are retained at `/opt/foundry896-cobrand-backup-20261129` on the VPS.
 Existing production analytics and unrelated content remain unchanged.
+
+PDF-only follow-up (QC-MARKETING-005): removed the background rectangle behind
+the Foundry logo; cover uses a light transparent mark and interior pages use a
+dark transparent mark. Five pages rendered/checked; all text remains identical.
+PDF SHA-256: af20cc373eafe5f8fb4d6109bf5b53eeeb1038b62759abf89cdab73ed12c2487.
+Public download matches. Previous copy:
+`/opt/foundry896-pdf-logo-backup-20261129`. Source d132372; no HTML or runtime change.
