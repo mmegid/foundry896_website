@@ -14,3 +14,15 @@ Validation: local desktop 1440px and mobile 390px browser checks passed for link
 Rollback: restore `/opt/foundry896-whitepaper-backup-20261129/index.html` to the active release's `index.html`; remove the newly added PDF only if withdrawing the document is intended. Previous index and active release path are retained in that backup directory. Rollback prepared but not exercised.
 
 Owner: Foundry 896 marketing owner for content; site release owner monitors HTTP 404/500 responses and the resource link. No DNS, email, or unrelated application configuration changed.
+
+## Co-branding update (QC-MARKETING-004)
+
+Source `9585e48` updates the paper with both the Foundry 896 badge and Shieldix
+emblem, using navy/gold/ivory. All five rendered PDF pages were inspected. The
+closing panel is informational, without a partnership invitation. Revised PDF
+SHA-256: `04556fa12628c799ef5e0b333b2d0eb4c10f98f39eab8f97d18302d30f711a68`.
+The homepage white-paper section now displays the co-branded 1200x630 thumbnail.
+Mobile 390px and desktop 1440px image loading/overflow checks passed. Public PDF
+bytes match the revised artifact; Nginx configuration passed. Previous homepage
+and PDF are retained at `/opt/foundry896-cobrand-backup-20261129` on the VPS.
+Existing production analytics and unrelated content remain unchanged.
