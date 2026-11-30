@@ -33,3 +33,11 @@ dark transparent mark. Five pages rendered/checked; all text remains identical.
 PDF SHA-256: af20cc373eafe5f8fb4d6109bf5b53eeeb1038b62759abf89cdab73ed12c2487.
 Public download matches. Previous copy:
 `/opt/foundry896-pdf-logo-backup-20261129`. Source d132372; no HTML or runtime change.
+
+Thumbnail follow-up (QC-MARKETING-006, November 29): removed the ivory rectangle
+behind the Foundry badge, using the transparent light mark on navy. Homepage
+now references social-v3.png; v2 is also corrected for existing direct links.
+The corrected pixel regression changes the logo surround from ivory (246,239,223)
+to navy (7,28,46). Dimensions remain 1200x630. Public asset bytes match the source;
+mobile browser image loading and overflow checks pass. Prior index/v2 image:
+`/opt/foundry896-thumbnail-backup-20261129`. Source b5897fe. PDF unchanged.
